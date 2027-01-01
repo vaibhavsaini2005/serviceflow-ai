@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Local databases & runtime data
+*.db
+*.sqlite
+*.sqlite3
+data/
+uploads/
+logs/
+artifacts/
+screenshots/
+
+# Real customer / service-centre samples (keep masked test fixtures only)
+sample_data/private/
+sample_data/raw/
+
+# Browser automation session state (cookies, storage)
+.auth/
+playwright/.auth/
+storage_state*.json
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini

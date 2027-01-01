@@ -1,0 +1,31 @@
+# Core backend & validation
+pydantic>=2.7,<3.0
+SQLAlchemy>=2.0,<3.0
+python-dotenv>=1.0,<2.0
+PyYAML>=6.0,<7.0
+httpx>=0.27,<1.0
+
+# REST API (optional thin layer over shared service layer)
+fastapi>=0.115,<1.0
+uvicorn>=0.30,<1.0
+python-multipart>=0.0.9,<1.0
+
+# Dashboard (MVP internal back-office UI)
+streamlit>=1.38,<2.0
+pandas>=2.1,<4.0
+
+# Image processing & OCR adapters
+opencv-python>=4.9,<5.0
+Pillow>=10.2,<13.0
+numpy>=1.26,<3.0
+pytesseract>=0.3.10,<1.0
+
+# Browser automation adapter (requires `playwright install chromium` when approved for live use)
+playwright>=1.46,<2.0
+
+# Testing
+pytest>=8.0,<10.0
+
+# Optional heavier OCR backends (install manually only after benchmarking on your hardware)
+# easyocr>=1.7
+# paddleocr>=2.8
